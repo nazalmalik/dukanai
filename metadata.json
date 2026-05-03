@@ -1,0 +1,6 @@
+{
+  "name": "DukanAI - آپ کی دکان، آپ کی زبان",
+  "description": "A professional voice-powered business management app for Pakistani small businesses. Features voice transaction entry, AI-powered Urdu/English extraction, inventory tracking, udhaar management, and profit analytics.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
